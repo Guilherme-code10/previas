@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Studio Nina Beauty | Prévia do site</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.ribbon{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:8px 14px}
+.ribbon b{color:var(--accent2)}
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-family:var(--display);font-size:22px;letter-spacing:.5px;white-space:nowrap}
+.logo small{display:block;font-family:var(--body);font-size:10px;letter-spacing:2px;text-transform:uppercase;opacity:.6;margin-top:-2px}
+nav.links{display:flex;gap:22px;font-size:14px}
+nav.links a{opacity:.75} nav.links a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:12px 22px;font-weight:600;cursor:pointer;background:var(--accent);color:var(--on-accent);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px -8px var(--accent)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.wa{background:#1faa53;color:#fff}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-size:14px;cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{padding:64px 0}
+h2.sec{font-family:var(--display);font-size:clamp(28px,4vw,40px);line-height:1.1;margin-bottom:10px}
+p.lead{opacity:.75;max-width:560px}
+footer{border-top:1px solid var(--line);padding:36px 0 90px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}
+footer h4{font-family:var(--display);font-size:18px;margin-bottom:6px}
+.credit{margin-top:28px;font-size:12px;opacity:.6}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;transition:.25s;z-index:60;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.fab-wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#1faa53;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px -6px rgba(0,0,0,.35);z-index:40}
+.note{font-size:12px;opacity:.6}
+.wrap>*{min-width:0}
+body{overflow-x:hidden}
+@media(max-width:760px){nav.links{display:none}section{padding:48px 0}}
+</style>
+<style>
+:root{--display:'Playfair Display',serif;--body:'Manrope',sans-serif;--bg:#fbf5f6;--card:#fffdfd;--ink:#2b2026;--line:#f0dfe3;--accent:#c06b86;--accent2:#f1cbd6;--on-accent:#fff}
+.hero{padding:70px 0 50px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-family:var(--display);font-size:clamp(42px,7vw,80px);line-height:1;font-weight:500}
+.hero h1 em{color:var(--accent);font-style:italic}
+.hero p{margin:20px 0 28px;font-size:18px;opacity:.8;max-width:470px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.stars{margin-top:26px;font-size:14px;opacity:.8}
+.stars b{color:var(--accent);letter-spacing:2px}
+.arch{aspect-ratio:3/4;border-radius:999px 999px 24px 24px;background:linear-gradient(160deg,var(--accent2),var(--accent));position:relative;overflow:hidden;display:grid;place-items:center}
+.arch svg{width:70%;color:var(--bg);opacity:.95}
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:28px}
+.s{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:6px;cursor:pointer;transition:.2s}
+.s:hover,.s.on{border-color:var(--accent);box-shadow:0 10px 30px -18px var(--accent)}
+.s h3{font-family:var(--display);font-size:24px;font-weight:500}
+.s p{font-size:14px;opacity:.7}
+.s .row{display:flex;justify-content:space-between;margin-top:auto;padding-top:10px;font-size:14px}
+.s .row b{font-size:17px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+.gal div{aspect-ratio:1;border-radius:16px;display:grid;place-items:center;font-size:13px;color:var(--bg);font-weight:600;text-align:center;padding:10px}
+.book{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.book .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+.cal{min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:22px;display:grid;gap:16px}
+.cal>*{min-width:0}
+.cal h4{font-size:13px;letter-spacing:1px;text-transform:uppercase;opacity:.6}
+.days,.hours{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.days::-webkit-scrollbar,.hours::-webkit-scrollbar{display:none}
+.day{flex:none;width:62px;border:1.5px solid var(--line);border-radius:14px;padding:8px 0;text-align:center;cursor:pointer;background:var(--card);font-size:12px}
+.day b{display:block;font-size:20px}
+.day.on,.hr.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.day.off{opacity:.35;cursor:not-allowed}
+.hr{flex:none;border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;background:var(--card);font-size:14px}
+.hr.busy{text-decoration:line-through;opacity:.35;cursor:not-allowed}
+.cal input,.cal select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;background:var(--card)}
+.sum{font-size:14px;background:var(--card);border-radius:12px;padding:12px;border:1px dashed var(--accent)}
+.book ul{list-style:none;margin-top:20px;display:grid;gap:10px}
+.book li::before{content:"✓ ";color:var(--accent);font-weight:800}
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}
+.rev div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;font-size:15px}
+.rev div b{display:block;color:var(--accent);margin-bottom:8px;letter-spacing:2px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.visit .box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.visit .box p{margin-top:6px}
+@media(max-width:820px){.hero .wrap,.book .wrap,.visit{grid-template-columns:1fr}.arch{display:none}.gal{grid-template-columns:repeat(2,1fr)}}
+</style>
+<body>
+<div class="ribbon">✨ <b>Prévia</b> feita especialmente para Studio Nina Beauty · fotos e valores ilustrativos</div>
+<header class="top"><div class="wrap">
+  <a href="#" class="logo">Studio Nina Beauty<small>Studio de beleza · Guarulhos</small></a>
+  <nav class="links"><a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#agendar">Agendar</a><a href="#visite">Onde estamos</a></nav>
+  <a class="btn" href="#agendar" style="padding:9px 16px;font-size:14px">Agendar</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Sua beleza, <em>no seu tempo.</em></h1>
+    <p>Veja os serviços e os valores, confira as fotos dos trabalhos e agende o seu horário em poucos toques, direto pelo WhatsApp.</p>
+    <div class="cta"><a class="btn" href="#agendar">Agendar horário</a><a class="btn ghost" href="#servicos">Ver serviços e valores</a></div>
+    <p class="stars"><b>★★★★★</b> avaliações das clientes em destaque</p>
+  </div>
+  <div class="arch"><svg viewBox="0 0 200 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M20 70c40-40 120-40 160 0"/><path d="M20 70c40 30 120 30 160 0"/><circle cx="100" cy="72" r="18" fill="currentColor"/><path d="M30 38 l-6 -22"/><path d="M45 50 l-5 -22"/><path d="M60 42 l-4 -22"/><path d="M75 54 l-3 -22"/><path d="M90 46 l-2 -22"/><path d="M105 58 l-1 -22"/><path d="M120 50 l0 -22"/><path d="M135 58 l1 -22"/><path d="M150 46 l2 -22"/><path d="M165 54 l3 -22"/><path d="M180 42 l4 -22"/><path d="M195 50 l5 -22"/></svg></div>
+</div></section>
+
+<section id="servicos" style="padding-top:10px"><div class="wrap">
+  <h2 class="sec">Serviços e valores</h2>
+  <p class="lead">A cliente já vê tudo antes de chamar, e escolhe o serviço com um toque.</p>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<section id="trabalhos" style="padding-top:0"><div class="wrap">
+  <h2 class="sec">Nossos trabalhos</h2>
+  <p class="lead">Aqui entram as fotos de antes e depois do Instagram de vocês.</p>
+  <div class="gal"><div style="background:#d595a8">Antes e depois</div><div style="background:#c06b86">Cílios</div><div style="background:#e2b3c1">Sobrancelhas</div><div style="background:#a85872">Resultados</div></div>
+</div></section>
+
+<section class="book" id="agendar"><div class="wrap">
+  <div>
+    <h2 class="sec">Agendamento em 30 segundos</h2>
+    <p class="lead">A cliente escolhe serviço, dia e horário livre, e o pedido de agendamento chega pronto no WhatsApp.</p>
+    <ul><li>Só aparecem os horários livres</li><li>Dias fechados ficam bloqueados</li><li>Lembrete de manutenção para a cliente voltar</li><li>Pedido chega pronto no WhatsApp</li></ul>
+  </div>
+  <div class="cal">
+    <div><h4>1. Serviço</h4><select id="sv" style="margin-top:8px"></select></div>
+    <div><h4>2. Dia</h4><div class="days" id="days" style="margin-top:8px"></div></div>
+    <div><h4>3. Horário</h4><div class="hours" id="hours" style="margin-top:8px"></div></div>
+    <div><h4>4. Seu nome</h4><input id="nm" placeholder="Como podemos te chamar?" style="margin-top:8px"></div>
+    <div class="sum" id="sum">Escolha o dia e o horário.</div>
+    <button class="btn wa" onclick="book()">Confirmar pelo WhatsApp</button>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="sec">O que as clientes dizem</h2>
+  <div class="rev"><div><b>★★★★★</b>Aqui entram as avaliações reais das suas clientes.</div><div><b>★★★★★</b>Depoimentos do Google ou do Instagram aparecem nesta parte.</div><div><b>★★★★★</b>Cada cliente satisfeita vira propaganda pro studio.</div></div>
+</div></section>
+
+<section id="visite" style="padding-top:0"><div class="wrap visit">
+  <div><h2 class="sec">Onde estamos</h2><p class="lead">Um espaço pensado para você se sentir à vontade.</p></div>
+  <div class="box">
+    <b>📍 Endereço do studio (Guarulhos - SP)</b>
+    <p>🕐 Horário de atendimento do studio</p>
+    <p style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Guarulhos SP">Como chegar</a><a class="btn wa" target="_blank" href="https://wa.me/5511939490253">WhatsApp</a></p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><h4>Studio Nina Beauty</h4><p class="note">Studio de beleza em Guarulhos.</p></div>
+    <div><h4>Horário</h4><p class="note">Horário de atendimento do studio</p></div>
+    <div><h4>Contato</h4><p class="note">WhatsApp (11) 93949-0253</p></div>
+  </div>
+  <p class="credit">Prévia criada por Guilherme Augusto · Sites para negócios de Guarulhos · guilherme-code10.github.io/guilherme-augusto-portfolio</p>
+</div></footer>
+<a class="fab-wa" href="https://wa.me/5511939490253" target="_blank" aria-label="WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+<div class="toast" id="toast"></div>
+<script>
+const CFG={"slug": "studio-nina-beauty", "nome": "Studio Nina Beauty", "sublogo": "Studio de beleza · Guarulhos", "fonts": "Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700", "vars": "--display:'Playfair Display',serif;--body:'Manrope',sans-serif;--bg:#fbf5f6;--card:#fffdfd;--ink:#2b2026;--line:#f0dfe3;--accent:#c06b86;--accent2:#f1cbd6;--on-accent:#fff", "h1": "Sua beleza, <em>no seu tempo.</em>", "hero_p": "Veja os serviços e os valores, confira as fotos dos trabalhos e agende o seu horário em poucos toques, direto pelo WhatsApp.", "nota": "avaliações das clientes em destaque", "servicos": [{"nome": "Extensão de cílios", "desc": "Exemplo: fio a fio, volume brasileiro ou russo.", "dur": "2h", "preco": 120}, {"nome": "Manutenção de cílios", "desc": "Exemplo: reposição para manter o olhar impecável.", "dur": "1h30", "preco": 80}, {"nome": "Design de sobrancelhas", "desc": "Exemplo: desenho personalizado para o seu rosto.", "dur": "40min", "preco": 40}, {"nome": "Lash lifting", "desc": "Exemplo: curvatura dos fios naturais.", "dur": "1h", "preco": 100}], "galeria": [["Antes e depois", "#d595a8"], ["Cílios", "#c06b86"], ["Sobrancelhas", "#e2b3c1"], ["Resultados", "#a85872"]], "book_itens": ["Só aparecem os horários livres", "Dias fechados ficam bloqueados", "Lembrete de manutenção para a cliente voltar", "Pedido chega pronto no WhatsApp"], "fechado": [0, 1], "horas": ["08:00", "09:30", "11:00", "13:00", "14:30", "16:00", "17:30"], "reviews": ["Aqui entram as avaliações reais das suas clientes.", "Depoimentos do Google ou do Instagram aparecem nesta parte.", "Cada cliente satisfeita vira propaganda pro studio."], "visite_p": "Um espaço pensado para você se sentir à vontade.", "endereco": "Endereço do studio (Guarulhos - SP)", "maps_q": "Guarulhos SP", "horario": "Horário de atendimento do studio", "footer_p": "Studio de beleza em Guarulhos.", "wa": "5511939490253", "wa_fmt": "(11) 93949-0253"};
+const brl=v=>'R$ '+v.toFixed(2).replace('.',',');
+let sel=0, day=null, hr=null;
+svc.innerHTML=CFG.servicos.map((s,i)=>`<div class="s" data-i="${i}"><h3>${s.nome}</h3><p>${s.desc}</p><div class="row"><span>⏱ ${s.dur}</span><b>${brl(s.preco)}</b></div></div>`).join('');
+sv.innerHTML=CFG.servicos.map((s,i)=>`<option value="${i}">${s.nome} · ${brl(s.preco)}</option>`).join('');
+svc.onclick=e=>{const c=e.target.closest('.s');if(!c)return;sv.value=c.dataset.i;sumUp();document.getElementById('agendar').scrollIntoView();toast('Serviço escolhido. Agora o dia e o horário')};
+sv.onchange=sumUp;
+const W=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const D=[];for(let i=0;i<14;i++){const d=new Date();d.setDate(d.getDate()+i);D.push(d)}
+days.innerHTML=D.map((d,i)=>`<div class="day ${CFG.fechado.includes(d.getDay())?'off':''}" data-i="${i}">${W[d.getDay()]}<b>${d.getDate()}</b></div>`).join('');
+days.onclick=e=>{const c=e.target.closest('.day');if(!c||c.classList.contains('off'))return;day=+c.dataset.i;hr=null;[...days.children].forEach(x=>x.classList.toggle('on',x===c));hrs()};
+function hrs(){const seed=D[day].getDate();hours.innerHTML=CFG.horas.map((h,i)=>`<div class="hr ${(i*7+seed)%5===0?'busy':''}">${h}</div>`).join('');sumUp()}
+hours.onclick=e=>{const c=e.target.closest('.hr');if(!c||c.classList.contains('busy'))return;hr=c.textContent;[...hours.children].forEach(x=>x.classList.toggle('on',x===c));sumUp()};
+function sumUp(){const s=CFG.servicos[sv.value];sum.innerHTML=day==null?'Escolha o dia e o horário.':`<b>${s.nome}</b> · ${W[D[day].getDay()]} ${D[day].toLocaleDateString('pt-BR')}${hr?' às '+hr:''} · ${brl(s.preco)}`}
+function book(){if(day==null||!hr)return toast('Escolha o dia e o horário');const s=CFG.servicos[sv.value];
+ const t=`Olá! Vim pelo site e quero agendar:\n• ${s.nome} (${brl(s.preco)})\n• ${W[D[day].getDay()]} ${D[day].toLocaleDateString('pt-BR')} às ${hr}\n• Nome: ${nm.value||'-'}`;
+ window.open('https://wa.me/'+CFG.wa+'?text='+encodeURIComponent(t),'_blank')}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2000)}
+{const f=[...days.children].find(x=>!x.classList.contains('off'));f.dispatchEvent(new MouseEvent('click',{bubbles:true}));}
+</script>
+</body></html>

@@ -183,6 +183,33 @@ a{color:inherit}
   </div>
 </section>
 
+<!-- marketing -->
+<style>
+.mk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.mk>div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.mk b{display:block;font:600 21px Lora,serif;margin-bottom:6px}.mk span{font-size:15px;opacity:.75}
+.funnel{display:flex;align-items:center;gap:10px;margin-top:26px;flex-wrap:wrap}
+.funnel em{font-style:normal;background:var(--wine);color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;animation:pulse 2.4s ease-in-out infinite}
+.funnel em:nth-of-type(2){animation-delay:.4s}.funnel em:nth-of-type(3){animation-delay:.8s}.funnel em:nth-of-type(4){animation-delay:1.2s}
+.funnel span{font-size:22px;color:var(--wine)}
+@keyframes pulse{50%{transform:scale(1.07);box-shadow:0 10px 24px -10px rgba(156,47,85,.7)}}
+@media(max-width:800px){.mk{grid-template-columns:1fr}}
+</style>
+<section class="s" data-name="Divulgação">
+  <div class="blob" style="width:420px;height:420px;background:#f2b8c6;right:-140px;top:-120px"></div>
+  <div class="in">
+    <h2 class="r">O site é a vitrine. A <em>divulgação</em> traz as clientes.</h2>
+    <p class="r lead">Para o site vender, ele precisa de um marketing direcionado que leve as pessoas até ele.</p>
+    <div class="r funnel"><em>Anúncio</em><span>→</span><em>Instagram</em><span>→</span><em>Site</em><span>→</span><em>Pedido no WhatsApp</em></div>
+    <div class="mk r">
+      <div><b>Tráfego pago</b><span>Anúncios no Instagram e no Facebook levando direto para o site.</span></div>
+      <div><b>Link na bio e nos stories</b><span>Todo post e story aponta para a vitrine.</span></div>
+      <div><b>Divulgação no WhatsApp</b><span>Status e listas com o link das peças novas.</span></div>
+    </div>
+    <p class="r" style="margin-top:18px;font-size:15px;opacity:.75">O marketing não está incluso na criação nem na manutenção. Ele é combinado e orçado à parte.</p>
+  </div>
+</section>
+
 <!-- final -->
 <style>
 .confetti{position:absolute;inset:0;pointer-events:none;z-index:1}
@@ -193,7 +220,7 @@ a{color:inherit}
   <div class="confetti" id="conf"></div>
   <div class="in">
     <h2 class="r" style="font-size:clamp(38px,6vw,76px)">A Val Modas <em>vendendo</em> também pelo site.</h2>
-    <p class="r lead">Guilherme Augusto · 2 anos criando sites para pequenos negócios.</p>
+    <p class="r lead">Guilherme Augusto · 2 anos criando sites para lojas e empresas.</p>
     <p class="r" style="margin-top:30px;display:flex;gap:14px;flex-wrap:wrap">
       <a class="btn" href="https://guilherme-code10.github.io/previas/val-modas.html" target="_blank">Ver a prévia do site →</a>
       <a class="btn ghost" href="https://wa.me/5511950622372" target="_blank">WhatsApp (11) 95062-2372</a>
